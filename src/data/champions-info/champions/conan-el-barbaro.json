@@ -1,0 +1,128 @@
+{
+  "slug": "conan-el-barbaro",
+  "name": "Conan el Bárbaro",
+  "faction": "Bárbaros",
+  "rarity": "Legendario",
+  "role": "Nuker de HP que hace más daño y tiene mejores sinergias al tener menos vida",
+  "type": "HP",
+  "affinity": "Espíritu",
+  "youtube_link": null,
+  "blessings": null,
+  "relics": null,
+  "gear": [
+    "piel-de-piedra",
+    "letal",
+    "salvaje"
+  ],
+  "uses": null,
+  "stats": {
+    "hp": 26595,
+    "speed": 104,
+    "attack": 705,
+    "defense": 1101,
+    "accuracy": 0,
+    "critRate": 15,
+    "critDamage": 63,
+    "resistance": 40
+  },
+  "skills": [
+    {
+      "name": "Espada Atlante (HP/DEF)",
+      "levels": [
+        {
+          "level_desc": "Nivel 2: Daño +5%"
+        },
+        {
+          "level_desc": "Nivel 3: Daño +10%"
+        },
+        {
+          "level_desc": "Nivel 4: Daño +10%"
+        }
+      ],
+      "multiplier": "?xHP/DEF",
+      "description": "Ataca a 1 enemigo.\n\n Cura a este campeón hasta el 75% de MAX HP si sus HP actuales están entre el 50% y el 75%; hasta el 50% de su MAX HP si sus HP actuales están entre el 25% y el 50%, o hasta el 25% de su MAX HP si sus HP actuales están por debajo del 25%.\n\n Contraataca con esta habilidad siempre que un enemigo haga que los HP de este campeón bajen al 75%, 50% o 25% o por debajo de esos valores. Ocurre una vez por habilidad.",
+      "buffDebuff": [],
+      "book_priority": "Ninguna"
+    },
+    {
+      "name": "Filosofía del Guerrero (HP/DEF)",
+      "levels": [
+        {
+          "level_desc": "Nivel 2: Daño +10%"
+        },
+        {
+          "level_desc": "Nivel 3: Daño +10%"
+        },
+        {
+          "level_desc": "Nivel 4: Tiempo de reutilización -1"
+        }
+      ],
+      "cooldown": 5,
+      "buffDebuff": [
+        {
+          "key_name": "burlon"
+        }
+      ],
+      "multiplier": "?xHP/DEF",
+      "description": "Ataca a 1 enemigo 3 veces. Destruye un 5% de ATK, DEF y MAX HP del objetivo (10% si Valeria está en el mismo grupo). Se acumula hasta el 30%. También destruye el 10% de PUNT y RES del objetivo (se acumula hasta un 30%) y un 5% de VEL (se acumula hasta un 15%), si valeria esta en el mismo grupo. Estos efectos no funcionan contra jefes.\n\n Luego obtén un turno adicional. También aplica un bufo de [Burlón] a este campeón durante 2 turnos.",
+      "book_priority": "Ninguna"
+    },
+    {
+      "name": "Poder de Crom (HP/DEF)",
+      "levels": [
+        {
+          "level_desc": "Nivel 2: Daño +10%"
+        },
+        {
+          "level_desc": "Nivel 3: Daño +10%"
+        },
+        {
+          "level_desc": "Nivel 4: Tiempo de reutilización -1"
+        }
+      ],
+      "cooldown": 4,
+      "buffDebuff": [
+        {
+          "key_name": "vista-aguda"
+        },
+        {
+          "key_name": "bloquear-revivir"
+        }
+      ],
+      "multiplier": "?xHP/DEF",
+      "description": "Ataca a todos los enemigos. Antes de atacar, sacrifica el 25% de HP de este campeón y aplica un bufo de [Vista Aguda] a este campeón durante 1 turno. Este campeón no puede morir a causa de esta habilidad.\n\n Hace el doble de daño a los enemigos que ya hayan recibido daño de la habilidad Filosofía del Guerrero.\n\n Aplica un debufo de [Bloquear Revivir] a los enemigos que mata esta habilidad.",
+      "book_priority": "Ninguna"
+    },
+    {
+      "name": "Vínculo Cimmerio (Pasiva)",
+      "description": "[Efecto Activo]\n\n Revive a este campeón con el 50% de HP y le aplica un bufo de [Inmortal] durante 1 turno si Valeria está en el mismo grupo.\n\n[Efecto Pasivo]\n\n Este campeón es inmune a los debufos de [Bloquear Revivir]",
+      "levels": [],
+      "buffDebuff": [],
+      "book_priority": "Ninguna"
+    },
+    {
+      "name": "Concédeme Venganza (Pasiva)",
+      "description": "[Efecto Activo]\n\n Cuando un enemigo que haya recibido daño de la habilidad Filosofía del Guerrero ataque a este campeón, activa un efecto de [Turno Instantáneo] en este campeón.\n\n[Efecto Pasivo]\n\n +0.5% DEF por cada 1% de MAX HP perdido (se acumula hasta el 25%).\n\n Este campeón ignora bufos de [Bloquear Daño] cuando tiene el 75% de HP o menos, bufos de [Inmortal] cuando tiene el 50% o menos de HP, efectos pasivos que reducen el daño recibido cuando tiene el 25% o menos de HP [No funciona contra Jefes]",
+      "levels": [],
+      "buffDebuff": [],
+      "book_priority": "Ninguna"
+    }
+  ],
+  "aura": [
+    {
+      "type": "",
+      "description": ""
+    }
+  ],
+  "forms": [],
+  "lore": null,
+  "image": "/src/assets/champions/conan-el-barbaro.webp",
+  "masteries": [],
+  "artworks": [],
+  "pros": [],
+  "contras": [],
+  "pve_stats": [],
+  "pvp_stats": [],
+  "game_modes": [],
+  "sinergias": []
+}

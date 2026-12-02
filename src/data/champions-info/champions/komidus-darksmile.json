@@ -3,27 +3,32 @@
   "name": "Komidus Darksmile",
   "faction": "Engendros",
   "rarity": "Mítico",
-  "role": "Nuker de bombas especialista en arenas",
+  "role": "Nuker de bombas especialista en arenas. Top contra equipos que lleven piel de piedra, no tan bueno si llevan Mercurial",
   "type": "Apoyo / HP",
   "affinity": "Magia",
   "youtube_link": "https://www.youtube.com/watch?v=uDceLZHfLBM",
   "blessings": [
     "polimorfia",
-    "ira-de-la-naturaleza"
+    "cosechar-vida"
   ],
   "relics": [
-    "garra_malefica",
-    "vial_del_sombrerero",
-    "lente_intangible"
+    "varita_de_sumision",
+    "corona_corrompida",
+    "rostro_inmortal",
+    "yelmotorre",
+    "vara_de_esporas",
+    "mente_de_marquat",
+    "impasse_temporal"
   ],
   "gear": [
     "piel-de-piedra",
     "bestial",
     "exactitud",
     "percepcion",
-    "mercurial"
+    "mercurial",
+    "redirigir"
   ],
-  "uses": "Nuker de bombas top en arenas",
+  "uses": "Nuker de bombas que escalan por HP. Brilla en arenas",
   "stats": null,
   "skills": [],
   "aura": [

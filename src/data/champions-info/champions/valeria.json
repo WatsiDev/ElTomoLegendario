@@ -1,0 +1,120 @@
+{
+  "slug": "valeria",
+  "name": "Valeria",
+  "faction": "Bárbaros",
+  "rarity": "Legendario",
+  "role": "Campeón de apoyo, pareja y buffer principal de Conan el Bárbaro",
+  "type": "Apoyo",
+  "affinity": "Fuerza",
+  "youtube_link": null,
+  "blessings": null,
+  "relics": null,
+  "gear": [
+    "percepcion",
+    "bestial",
+    "velocidad",
+    "impulso"
+  ],
+  "uses": null,
+  "stats": {
+    "hp": 22305,
+    "speed": 108,
+    "attack": 936,
+    "defense": 1156,
+    "accuracy": 20,
+    "critRate": 15,
+    "critDamage": 50,
+    "resistance": 30
+  },
+  "skills": [
+    {
+      "name": "Espadachina Ágil (ATK)",
+      "levels": [
+        {
+          "level_desc": "Nivel 2: Daño +10%"
+        },
+        {
+          "level_desc": "Nivel 3: Daño +10%"
+        }
+      ],
+      "buffDebuff": [
+        {
+          "key_name": "aumentar-vel-2"
+        }
+      ],
+      "multiplier": "?xATK",
+      "description": "Ataca a 1 enemigo 2 veces.\n\n Cada ataque llena un 10% la Barra de Turno de este campeón.\n\n Aplica un bufo de 30% de [Aumentar VEL] a todos los aliados durante 2 turnos",
+      "book_priority": "Ninguna"
+    },
+    {
+      "name": "Destreza Cautivadora",
+      "levels": [
+        {
+          "level_desc": "Nivel 2: Probabilidad Bufo/Debufo +10%"
+        },
+        {
+          "level_desc": "Nivel 3: Probabilidad Bufo/Debufo +15%"
+        },
+        {
+          "level_desc": "Nivel 4: Tiempo de reutilización -1"
+        },
+        {
+          "level_desc": "Nivel 5: Tiempo de reutilización -1"
+        }
+      ],
+      "cooldown": 5,
+      "description": "Tiene un 75% de probabilidad de aumetnar 2 turnos los tiempos de reutilización de todas las habilidades enemigas. También tiene un 75% de probabilidad de reducir un 15% las barras de turno de todos los enemigos.\n\n Aplica un debufo de 30% de [Reducir VEL] a todos los enemigos durante 2 turnos.\n\n Ignora el 100% de RES de cvada objetivo con esta habilidad si Conan el Bárbaro está en el mismo grupo.",
+      "buffDebuff": [],
+      "book_priority": "Ninguna"
+    },
+    {
+      "name": "Amor Altruista (ATK)",
+      "levels": [
+        {
+          "level_desc": "Nivel 2: Tiempo de reutilización -1"
+        },
+        {
+          "level_desc": "Nivel 3: Tiempo de reutilización -1"
+        },
+        {
+          "level_desc": "Nivel 4: Tiempo de reutilización -1"
+        }
+      ],
+      "cooldown": 6,
+      "buffDebuff": [
+        {
+          "key_name": "romper-2"
+        },
+        {
+          "key_name": "berserker"
+        }
+      ],
+      "description": "Elimina todos los debufos del aliado objetivo y le aplica un bufo de 15% de [Romper] durante 2 turnos. Este campeón no puede ser el objetivo de esta habilidad.\n\n Si el objetivo es Conan el Bárbaro, también le aplica un debufo de [Berserker] durante 1 turno.\n\n También llena un 30% la narra de turno del objetivo. Si el objetivo es Conan el Bárbaro, llena su barra de turno un 75% en vez del 30%.",
+      "book_priority": "Ninguna"
+    },
+    {
+      "name": "No podrán separarnos (Pasiva)",
+      "description": "Cuando un enemigo usa una habilidad que elimina bufo o reduce la duración de bufos contra este campeón, copia el efecto contra dicho enemigo.\n\n Al copiar el efecto, este campeón eliminará todos los bufos del enemigo o reducirá 1 turno la duración de todos sus bufos. Si hay varios campeones en el grupo con esta habilidad, solo se activa una. Si este campeón en concreto está muerto, esta habilidad no se activa en las copias repetidas de este campeón.\n\n Si Conan el Bárbaro está en el mismo grupo, ambos campeones se vuelven inmunes a los efectos qeu elminan bufos, roban bufos o reducen la duración de bufos. Este efecto funciona aunque este campeón esté muerto.",
+      "levels": [],
+      "buffDebuff": [],
+      "book_priority": "Ninguna"
+    }
+  ],
+  "aura": [
+    {
+      "type": "vel",
+      "description": "Aumenta la VEL de todos los aliados en todas las batallas en 20%"
+    }
+  ],
+  "forms": [],
+  "lore": null,
+  "image": "/src/assets/champions/valeria.webp",
+  "masteries": [],
+  "artworks": [],
+  "pros": [],
+  "contras": [],
+  "pve_stats": [],
+  "pvp_stats": [],
+  "game_modes": [],
+  "sinergias": []
+}
